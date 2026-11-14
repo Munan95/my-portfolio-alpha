@@ -84,11 +84,11 @@ const About = () => {
           </ul>
         </div>
 
-        <div className="flex flex-wrap items-center gap-4 py-8">
+        <div className="flex flex-row flex-wrap items-center gap-4 py-8"> 
           <Link
             href={Plink.Resume}
             download
-            className="flex w-fit items-center gap-3 rounded-full bg-white px-10 py-4 font-semibold text-black shadow-xl shadow-white/10 transition-all hover:-translate-y-1 hover:shadow-white/20 active:scale-95"
+            className="flex w-fit items-center gap-3 rounded-full bg-white px-8 py-4 font-semibold text-black shadow-xl shadow-white/10 transition-all hover:-translate-y-1 hover:shadow-white/20 active:scale-95"
           >
             <svg
               stroke="currentColor"
