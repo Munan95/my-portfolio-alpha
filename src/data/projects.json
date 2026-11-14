@@ -1,5 +1,17 @@
 [
   {
+    "id": 42,
+    "title": "EduDash - Student Management System",
+    "description": "EduDash is a responsive, web-based Student Management System designed to provide an intuitive and efficient platform for managing student academic information. The application features a comprehensive dashboard displaying total students, total courses, recent student records, and recent marks. It includes dedicated modules for managing students, courses, attendance, and academic marks, along with a streamlined sidebar navigation system for easy access to different sections. The dashboard provides an organized overview of student information, course details, attendance records, and academic performance, while user authentication through an admin login interface ensures secure access to the management platform, delivering a user-friendly and efficient academic management experience.",
+    "image": "/project-4.png",
+    "tags": [
+      "Next.js 16 (App Router)",
+      "JavaScript"
+    ],
+    "live": "https://student-management-system-delta-dun.vercel.app",
+    "github": "https://github.com/Munan95/student-management-system"
+  },
+  {
     "id": 41,
     "title": "Photo Gallery - Photography Management System",
     "description": "Photo Gallery is a responsive, web-based photo management platform designed to provide users with an intuitive and visually engaging browsing experience. The application features a dynamic photo gallery with album-based filtering, real-time search functionality, and detailed photo views. It displays photo and album metadata, including unique identifiers and titles, while offering a streamlined navigation system with Home, About, and Contact pages. The platform also includes dark mode support and user authentication through a login interface, delivering a seamless and accessible photo discovery experience.",
